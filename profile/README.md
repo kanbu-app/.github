@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://github.com/kanbu-app.png" width="60" alt="Kanbu"> Kanbu
+# Kanbu
 
 **Project management that fits in your brain.**
 
